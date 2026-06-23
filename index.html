@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- Viewport Lock logic exactly like Pegasus Clinic -->
+  <script>
+    if (navigator.userAgent.match(/(iPhone|Android.*Mobile)/)) {
+      document.head.insertAdjacentHTML('beforeend', '<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=2.0,user-scalable=1">');
+    } else {
+      document.head.insertAdjacentHTML('beforeend', '<meta name="viewport" content="width=1600,maximum-scale=2.0,user-scalable=1">');
+    }
+  </script>
+  
+  <meta name="format-detection" content="telephone=no" />
+  <title>Centro Fénix | Equipo Interdisciplinario de Salud y Estética</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Centro Fénix: Equipo clínico e interdisciplinario en San Miguel de Tucumán. Especialistas en Odontología, Dermocosmética Estética, Psicología, Psicopedagogía y Fonoaudiología.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://www.centrofenix.com.ar" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro Fénix | Equipo Interdisciplinario de Salud y Estética">
+  <meta property="og:description" content="Salud, Bienestar y Estética en Tucumán. Odontología, Estética Facial, Psicología, Psicopedagogía y Fonoaudiología.">
+  <meta property="og:url" content="https://www.centrofenix.com.ar">
+  <meta property="og:image" content="assets/hero_clinic.png">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="main-header" id="mainHeader">
+    <div class="container header-container">
+      <a href="#top" class="logo" id="headerLogo">
+        <div class="logo-icon">
+          <!-- Stylized Phoenix Icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C11.5 4 10 5.5 8 6C10 7 11.5 8.5 12 10.5C12.5 8.5 14 7 16 6C14 5.5 12.5 4 12 2Z"/>
+            <path d="M4 12C6.5 12 8.5 10 9 7.5C7.5 9 5.5 9.5 4 12Z"/>
+            <path d="M20 12C17.5 12 15.5 10 15 7.5C16.5 9 18.5 9.5 20 12Z"/>
+            <path d="M12 12C9 14.5 9 18.5 12 22C15 18.5 15 14.5 12 12Z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">Centro Fénix</span>
+          <span class="logo-subtitle">Salud & Estética</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#top" class="nav-link">Inicio</a>
+        <a href="#nosotros" class="nav-link">Sobre Nosotros</a>
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#metodologia" class="nav-link">Cómo Trabajamos</a>
+        <a href="#equipo" class="nav-link">Equipo</a>
+        <a href="#preguntas" class="nav-link">Preguntas</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- Desktop Phone block like Pegasus Clinic -->
+        <div class="header-phone-block">
+          <svg class="header-phone-icon"><use xlink:href="#icon-tel"></use></svg>
+          <div class="header-phone-info">
+            <span class="header-phone-num">0381 490-9716</span>
+            <span class="header-phone-hours">Lun a Vie: 9:00 - 18:00</span>
+          </div>
+        </div>
+        
+        <a href="https://wa.me/5493814909716" target="_blank" class="btn btn-primary" id="headerBtnCta">
+          <i class="fa-brands fa-whatsapp"></i> Reservar Turno
+        </a>
+        <button class="nav-toggle" id="navToggleBtn" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO BANNER
+       ========================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container grid-2">
+      <div class="hero-content">
+        <div class="badge-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Salud, Estética & Bienestar
+        </div>
+        <h1 class="hero-title">
+          Tu bienestar integral, <span class="text-gradient">nuestro compromiso</span>
+        </h1>
+        <p class="hero-desc">
+          Centro Fénix ofrece un abordaje interdisciplinario que combina Odontología, Dermocosmética Estética, Psicología, Psicopedagogía y Fonoaudiología en San Miguel de Tucumán. Cuidamos de vos de manera integral.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn btn-primary" id="heroBtnConsultar">
+            Realizar Consulta
+          </a>
+          <a href="#especialidades" class="btn btn-outline" id="heroBtnEspecialidades">
+            Ver Especialidades 
+            <svg class="btn-arrow-svg"><use xlink:href="#icon-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual-wrapper">
+        <div class="hero-image-container">
+          <img src="assets/hero_clinic.png" alt="Instalaciones modernas y profesionales de Centro Fénix Tucumán">
+        </div>
+        
+        <!-- Rotating Circular Badge (Pegasus Clinic Style) -->
+        <div class="circle-badge-container">
+          <div class="circle-badge">
+            <svg viewBox="0 0 100 100">
+              <path id="textPath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+              <text>
+                <textPath href="#textPath">
+                  CENTRO FENIX • SALUD Y ESTETICA •
+                </textPath>
+              </text>
+            </svg>
+            <div class="badge-center-icon">
+              <i class="fa-solid fa-feather-pointed"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONCEPT / PHILOSOPHY SECTION
+       ========================================== -->
+  <section class="concept-section section-padding" id="nosotros">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Nuestra Filosofía
+        </span>
+        <h2 class="section-title">Cuidado profesional en cada etapa de tu vida</h2>
+        <p class="section-desc">
+          En Centro Fénix creemos en el equilibrio integral entre salud mental, física y estética. Nuestro equipo interdisciplinario trabaja de forma coordinada en consultorios equipados con tecnología moderna para ofrecerte un espacio confortable y de máxima confianza.
+        </p>
+      </div>
+      
+      <div class="grid-3">
+        <div class="concept-card">
+          <div class="concept-icon">
+            <i class="fa-solid fa-house-medical"></i>
+          </div>
+          <h3>Instalaciones Médicas</h3>
+          <p>
+            Contamos con consultorios clínicos y odontológicos equipados con altos estándares de bioseguridad, higiene y confort para tu atención.
+          </p>
+        </div>
+        
+        <div class="concept-card">
+          <div class="concept-icon">
+            <i class="fa-solid fa-user-doctor"></i>
+          </div>
+          <h3>Enfoque Interdisciplinario</h3>
+          <p>
+            Integramos miradas de diferentes áreas de la salud y la estética para brindarte planes de tratamiento preventivos, terapéuticos y estéticos completos.
+          </p>
+        </div>
+        
+        <div class="concept-card">
+          <div class="concept-icon">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h3>Ética y Calidad Humana</h3>
+          <p>
+            Priorizamos la calidez en la atención. Te escuchamos y te asesoramos de forma personalizada para que te sientas seguro en cada paso de tu tratamiento.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SPECIALTIES SECTION
+       ========================================== -->
+  <section class="specialties-section section-padding" id="especialidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Nuestras Especialidades
+        </span>
+        <h2 class="section-title">Servicios Clínicos & Estéticos</h2>
+        <p class="section-desc">
+          Ofrecemos especialidades articuladas para atender la salud bucal, dermatológica, cognitiva y emocional de toda la familia en San Miguel de Tucumán.
+        </p>
+      </div>
+      
+      <div class="grid-3">
+        <!-- Odontología -->
+        <div class="specialty-card">
+          <div class="specialty-img-wrapper">
+            <img src="assets/service_dentistry.png" alt="Odontología y Prótesis Dental Centro Fénix">
+          </div>
+          <div class="specialty-info">
+            <div class="specialty-icon-box">
+              <i class="fa-solid fa-tooth"></i>
+            </div>
+            <h3 class="specialty-title">Odontología & Prótesis</h3>
+            <p class="specialty-desc">
+              Recuperá tu sonrisa y tu confianza. Diagnóstico, prótesis dentales, operatoria general y odontología estética integral.
+            </p>
+            <div class="specialty-features">
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Prótesis Dentales a Medida
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Odontología General y Estética
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Salud Bucal Preventiva
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dermocosmética -->
+        <div class="specialty-card">
+          <div class="specialty-img-wrapper">
+            <img src="assets/service_dermocosmetics.png" alt="Dermocosmética Estética Centro Fénix">
+          </div>
+          <div class="specialty-info">
+            <div class="specialty-icon-box">
+              <i class="fa-solid fa-spa"></i>
+            </div>
+            <h3 class="specialty-title">Dermocosmética Estética</h3>
+            <p class="specialty-desc">
+              Tratamientos personalizados para potenciar la salud y luminosidad de tu piel. Estética facial y corporal avanzada.
+            </p>
+            <div class="specialty-features">
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Limpieza Facial & Peeling
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Rejuvenecimiento Cutáneo
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Tratamientos Faciales y Corporales
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Psicología -->
+        <div class="specialty-card">
+          <div class="specialty-img-wrapper">
+            <img src="assets/service_psychology.png" alt="Psicología Clínica Centro Fénix">
+          </div>
+          <div class="specialty-info">
+            <div class="specialty-icon-box">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3 class="specialty-title">Psicología</h3>
+            <p class="specialty-desc">
+              Espacio terapéutico individual y familiar. Acompañamiento y psicoterapia para niños, adolescentes y adultos.
+            </p>
+            <div class="specialty-features">
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Psicoterapia Individual (Adultos y Niños)
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Orientación y Acompañamiento Familiar
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Abordaje de Ansiedad, Estrés y Duelos
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Psicopedagogía -->
+        <div class="specialty-card" style="grid-column: span 1 / auto;">
+          <div class="specialty-img-wrapper">
+            <img src="assets/service_psychopedagogy.png" alt="Psicopedagogía Clínica Centro Fénix">
+          </div>
+          <div class="specialty-info">
+            <div class="specialty-icon-box">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="specialty-title">Psicopedagogía</h3>
+            <p class="specialty-desc">
+              Evaluación y tratamiento de las dificultades en los procesos de aprendizaje y potenciación cognitiva escolar.
+            </p>
+            <div class="specialty-features">
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Evaluación Psicopedagógica Integral
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Estimulación y Apoyo Cognitivo
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Orientación Vocacional y Ocupacional
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fonoaudiología -->
+        <div class="specialty-card" style="grid-column: span 1 / auto;">
+          <div class="specialty-img-wrapper">
+            <img src="assets/service_speech.png" alt="Fonoaudiología y Audiología Centro Fénix">
+          </div>
+          <div class="specialty-info">
+            <div class="specialty-icon-box">
+              <i class="fa-solid fa-ear-listen"></i>
+            </div>
+            <h3 class="specialty-title">Fonoaudiología & Audiología</h3>
+            <p class="specialty-desc">
+              Rehabilitación del lenguaje, habla y voz. Estudios audiológicos avanzados y contención clínica integral.
+            </p>
+            <div class="specialty-features">
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Evaluaciones Audiológicas (Audiometría)
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Estimulación Temprana del Habla
+              </div>
+              <div class="specialty-feat-item">
+                <svg class="specialty-feat-icon"><use xlink:href="#icon-star"></use></svg> 
+                Tratamiento de Patologías Vocales
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       METHODOLOGY / TIMELINE SECTION
+       ========================================== -->
+  <section class="methodology-section section-padding" id="metodologia">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Nuestro Proceso
+        </span>
+        <h2 class="section-title">Tu camino hacia el bienestar</h2>
+        <p class="section-desc">
+          Estructuramos tu atención de forma organizada, asegurándote un seguimiento clínico riguroso e interdisciplinario.
+        </p>
+      </div>
+      
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <!-- Step 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content-wrapper">
+            <div class="timeline-content">
+              <span class="timeline-step">Paso 01</span>
+              <h3>Consulta Inicial e Indagación</h3>
+              <p>
+                Primer contacto en consultorio o de forma online. Evaluamos los motivos de consulta, necesidades estéticas o clínicas y asignamos el turno con el especialista idóneo.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-info">
+            <p style="font-weight: 700; color: var(--secondary)">Primer contacto orientador</p>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content-wrapper">
+            <div class="timeline-content">
+              <span class="timeline-step">Paso 02</span>
+              <h3>Valoración & Diagnóstico</h3>
+              <p>
+                El profesional realiza el examen clínico odontológico, el test cutáneo dermocosmético o la evaluación psicoterapéutica/audiológica según corresponda.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-info">
+            <p style="font-weight: 700; color: var(--secondary)">Diagnóstico preciso en consultorio</p>
+          </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content-wrapper">
+            <div class="timeline-content">
+              <span class="timeline-step">Paso 03</span>
+              <h3>Diseño del Plan de Tratamiento</h3>
+              <p>
+                Te presentamos el plan personalizado (frecuencia, técnicas, materiales e inversión). Coordinamos las citas respetando tus tiempos y rutinas personales.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-info">
+            <p style="font-weight: 700; color: var(--secondary)">Planificación médica a tu medida</p>
+          </div>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content-wrapper">
+            <div class="timeline-content">
+              <span class="timeline-step">Paso 04</span>
+              <h3>Seguimiento y Prevención</h3>
+              <p>
+                Monitoreamos la evolución clínica, de aprendizaje o estética. Coordinamos chequeos de mantenimiento preventivo regulares para consolidar tus resultados a largo plazo.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-info">
+            <p style="font-weight: 700; color: var(--secondary)">Cuidado y prevención permanente</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TEAM SECTION
+       ========================================== -->
+  <section class="team-section section-padding" id="equipo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Profesionales
+        </span>
+        <h2 class="section-title">El equipo clínico</h2>
+        <p class="section-desc">
+          Especialistas con trayectoria dedicados al cuidado de tu salud integral en un entorno cálido y moderno.
+        </p>
+      </div>
+      
+      <div class="grid-4">
+        <!-- Team Member 1 - Dentist -->
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-placeholder-art">
+              <i class="fa-solid fa-tooth"></i>
+            </div>
+          </div>
+          <div class="team-info-box">
+            <h3 class="team-name">Od. Joaquín Herrera</h3>
+            <span class="team-role">Odontología / Prótesis Dental</span>
+            <p class="team-bio">Especialista en odontología estética, prótesis funcionales, implantes y rehabilitación bucal.</p>
+          </div>
+        </div>
+        
+        <!-- Team Member 2 - Dermocosmiatra -->
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-placeholder-art">
+              <i class="fa-solid fa-spa"></i>
+            </div>
+          </div>
+          <div class="team-info-box">
+            <h3 class="team-name">Cosm. Clara Benítez</h3>
+            <span class="team-role">Dermocosmiatra / Estética</span>
+            <p class="team-bio">Especializada en aparatología facial y corporal, peelings químicos y cuidado dermoestético.</p>
+          </div>
+        </div>
+        
+        <!-- Team Member 3 - Psicopedagoga -->
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-placeholder-art">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+          </div>
+          <div class="team-info-box">
+            <h3 class="team-name">Lic. Sofía Alarcón</h3>
+            <span class="team-role">Psicopedagoga / Coordinación</span>
+            <p class="team-bio">Especialista en neurodesarrollo cognitivo, diagnóstico psicopedagógico y estimulación cognitiva.</p>
+          </div>
+        </div>
+        
+        <!-- Team Member 4 - Fonoaudiologa -->
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-placeholder-art">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+          </div>
+          <div class="team-info-box">
+            <h3 class="team-name">Lic. Valeria Gómez</h3>
+            <span class="team-role">Fonoaudióloga</span>
+            <p class="team-bio">Especializada en audiología clínica, reeducación vocal y estimulación temprana del habla.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FAQ SECTION (PREGUNTAS FRECUENTES)
+       ========================================== -->
+  <section class="faq-section section-padding" id="preguntas">
+    <div class="container">
+      <div class="section-header" style="margin-left: auto; margin-right: auto; text-align: center;">
+        <span class="section-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Preguntas
+        </span>
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <p class="section-desc">
+          Resolvemos tus principales dudas acerca de la reserva de turnos, tratamientos y obras sociales en Centro Fénix.
+        </p>
+      </div>
+      
+      <div class="faq-wrapper">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-header" id="faqBtn1">
+            ¿Cómo solicito un turno en consultorios?
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Podés solicitar tu turno directamente haciendo clic en el botón de WhatsApp (`0381 490-9716`), llamando al mismo número, o completando nuestro formulario web en esta sección de contacto.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-header" id="faqBtn2">
+            ¿Trabajan con obras sociales o prepagas en Tucumán?
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Atendemos de manera particular. Te brindamos la factura oficial correspondiente y los informes clínicos necesarios para que puedas tramitar con facilidad el reintegro ante tu obra social o empresa de medicina prepaga.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-header" id="faqBtn3">
+            ¿Cuáles son los tratamientos dermoestéticos disponibles?
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Ofrecemos limpiezas faciales profundas, peelings químicos y mecánicos, tratamientos de hidratación, rejuvenecimiento no invasivo y aparatología de última generación orientada a la estética corporal y facial.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-header" id="faqBtn4">
+            ¿Dónde se encuentra ubicado el centro?
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Nuestros consultorios están ubicados en la calle **Lamadrid 1226, en San Miguel de Tucumán, Argentina**, una zona central con excelente accesibilidad de transporte y estacionamiento en las inmediaciones.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT & LOCATION SECTION
+       ========================================== -->
+  <section class="contact-section section-padding" id="contacto">
+    <div class="container grid-2">
+      <div class="contact-info-panel">
+        <div class="badge-tag">
+          <svg class="icon-shine-decor"><use xlink:href="#icon-shine"></use></svg>
+          Hablemos
+        </div>
+        <h2 class="contact-title">Iniciá tu consulta hoy mismo</h2>
+        <p class="contact-lead">
+          Dejanos tus datos o realizá tu consulta directa vía telefónica. Nuestro equipo se contactará a la brevedad para asesorarte.
+        </p>
+        
+        <div class="contact-methods">
+          <!-- Address -->
+          <div class="contact-method-card">
+            <div class="contact-method-icon">
+              <svg><use xlink:href="#icon-pin"></use></svg>
+            </div>
+            <div class="contact-method-details">
+              <h4>Ubicación del Consultorio</h4>
+              <p>Lamadrid 1226, San Miguel de Tucumán, Argentina</p>
+            </div>
+          </div>
+          
+          <!-- Phone / WhatsApp -->
+          <div class="contact-method-card">
+            <div class="contact-method-icon">
+              <svg><use xlink:href="#icon-phone"></use></svg>
+            </div>
+            <div class="contact-method-details">
+              <h4>Teléfono de Contacto</h4>
+              <p><a href="tel:+5493814909716">0381 490-9716</a> (Admisiones)</p>
+            </div>
+          </div>
+          
+          <!-- Email -->
+          <div class="contact-method-card">
+            <div class="contact-method-icon">
+              <svg><use xlink:href="#icon-mail"></use></svg>
+            </div>
+            <div class="contact-method-details">
+              <h4>Correo Electrónico</h4>
+              <p><a href="mailto:fenix.conectado@gmail.com">fenix.conectado@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mock Map Visual -->
+        <div class="mock-map-box">
+          <div class="map-visual-placeholder">
+            <svg><use xlink:href="#icon-pin"></use></svg>
+            <span>Consultorios en San Miguel de Tucumán</span>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Lamadrid 1226 - Ubicación céntrica y confortable.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Form Wrapper -->
+      <div class="contact-form-wrapper">
+        <h3 style="font-size: 1.8rem; margin-bottom: 24px; color: var(--primary);">Formulario de Consulta</h3>
+        <form id="contactForm" action="#" method="POST">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="formName" class="form-label">Nombre del Paciente / Adulto</label>
+              <input type="text" id="formName" class="form-control" placeholder="Ej: María González" required>
+            </div>
+            <div class="form-group">
+              <label for="formPhone" class="form-label">Teléfono / Celular</label>
+              <input type="tel" id="formPhone" class="form-control" placeholder="Ej: 381 490 9716" required>
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="formEmail" class="form-label">Email</label>
+              <input type="email" id="formEmail" class="form-control" placeholder="paciente@ejemplo.com" required>
+            </div>
+            <div class="form-group">
+              <label for="formAge" class="form-label">Edad del Paciente</label>
+              <input type="number" id="formAge" class="form-control" placeholder="Ej: 35" min="1" max="110">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="formArea" class="form-label">Especialidad de Consulta</label>
+            <select id="formArea" class="form-control">
+              <option value="odontologia">Odontología & Prótesis Dental</option>
+              <option value="dermocosmetica">Dermocosmética Estética</option>
+              <option value="psicologia">Psicología</option>
+              <option value="psicopedagogia">Psicopedagogía</option>
+              <option value="fonoaudiologia">Fonoaudiología & Audiología</option>
+              <option value="interdisciplinario" selected>Consulta General / Múltiple</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="formMessage" class="form-label">Mensaje / Motivo de tu consulta</label>
+            <textarea id="formMessage" class="form-control" placeholder="Breve descripción de los síntomas, tratamiento estético de interés, etc." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%;" id="formSubmitBtn">
+            Enviar Consulta 
+            <svg class="btn-arrow-svg" style="margin-left: 8px; filter: brightness(10);"><use xlink:href="#icon-arrow"></use></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="logo">
+            <div class="logo-icon" style="background: var(--bg-white);">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C11.5 4 10 5.5 8 6C10 7 11.5 8.5 12 10.5C12.5 8.5 14 7 16 6C14 5.5 12.5 4 12 2Z" fill="var(--primary)"/>
+                <path d="M4 12C6.5 12 8.5 10 9 7.5C7.5 9 5.5 9.5 4 12Z" fill="var(--primary)"/>
+                <path d="M20 12C17.5 12 15.5 10 15 7.5C16.5 9 18.5 9.5 20 12Z" fill="var(--primary)"/>
+                <path d="M12 12C9 14.5 9 18.5 12 22C15 18.5 15 14.5 12 12Z" fill="var(--primary)"/>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: var(--bg-white);">Centro Fénix</span>
+              <span class="logo-subtitle" style="color: rgba(240,239,245,0.4)">Salud & Estética</span>
+            </div>
+          </a>
+          <p>Acompañamos tu salud integral, cuidado bucal y dermatología estética a través de un equipo de profesionales articulados en San Miguel de Tucumán.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Inicio</a></li>
+            <li><a href="#nosotros">Sobre Nosotros</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#metodologia">Cómo Trabajamos</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Legal & Redes</h4>
+          <ul class="footer-links">
+            <li><a href="#preguntas">Preguntas Frecuentes</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100063816743844" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook Oficial</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contacto</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fa-solid fa-map-pin"></i> <span>Lamadrid 1226, Tucumán</span></li>
+            <li><i class="fa-solid fa-phone"></i> <span>0381 490-9716</span></li>
+            <li><i class="fa-solid fa-envelope"></i> <span>fenix.conectado@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> Centro Fénix. Todos los derechos reservados.</p>
+        <div class="contact-social-links">
+          <a href="https://www.facebook.com/profile.php?id=100063816743844" target="_blank" class="social-btn" aria-label="Facebook">
+            <svg><use xlink:href="#facebook-svg-icon"></use></svg>
+          </a>
+          <a href="https://wa.me/5493814909716" target="_blank" class="social-btn" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MOBILE FLOATING STICKY CONTACT BAR
+       ========================================== -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar">
+    <a href="tel:+5493814909716" class="sticky-action-btn" id="stickyLlamar">
+      <svg style="width: 20px; height: 20px; fill: currentColor;"><use xlink:href="#icon-tel"></use></svg>
+      <span>Llamar</span>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=100063816743844" target="_blank" class="sticky-action-btn" id="stickyFacebook">
+      <i class="fa-brands fa-facebook"></i>
+      <span>Facebook</span>
+    </a>
+    <a href="https://wa.me/5493814909716" target="_blank" class="sticky-action-btn" id="stickyWhatsapp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>Reservar Turno</span>
+    </a>
+  </div>
+
+  <!-- SVG Sprite definitions copied directly from PEGASUS CLINIC HTML -->
+  <svg style="display: none;">
+    <!-- facebook icon -->
+    <symbol id="facebook-svg-icon" viewBox="0 0 1024 1024">
+      <path d="M1024,512C1024,229.2,794.8,0,512,0S0,229.2,0,512c0,255.6,187.2,467.4,432,505.8V660H302V512h130V399.2 C432,270.9,508.4,200,625.4,200c56,0,114.6,10,114.6,10v126h-64.6c-63.6,0-83.4,39.5-83.4,80v96h142l-22.7,148H592v357.8 C836.8,979.4,1024,767.6,1024,512z"/>
+    </symbol>
+    
+    <!-- icon-tel -->
+    <symbol id="icon-tel" viewBox="0 0 24 24.02">
+      <path d="m18.25,15.88c-.61-.7-1.68-.77-2.38-.16-.06.05-.11.1-.16.16-.59.59-1.19,1.18-1.77,1.78-.11.16-.33.2-.49.09-.39-.21-.8-.38-1.16-.61-1.7-1.1-3.2-2.46-4.45-4.05-.65-.77-1.19-1.63-1.59-2.55-.09-.16-.05-.36.09-.47.59-.58,1.17-1.16,1.76-1.75.72-.6.81-1.68.21-2.4-.07-.08-.14-.15-.22-.21-.46-.47-.93-.92-1.39-1.39s-.95-.97-1.44-1.44c-.61-.7-1.68-.77-2.38-.16-.06.05-.11.1-.16.16-.6.59-1.18,1.2-1.78,1.78C.37,5.17.05,5.87,0,6.61c-.05,1.22.17,2.44.64,3.56.9,2.34,2.2,4.51,3.84,6.4,2.16,2.59,4.84,4.69,7.87,6.16,1.35.71,2.84,1.14,4.36,1.27,1.03.12,2.05-.27,2.74-1.04.51-.58,1.08-1.09,1.62-1.64.72-.61.81-1.68.2-2.4-.06-.07-.12-.13-.19-.19-.95-.95-1.9-1.9-2.86-2.85Zm-.95-3.98l1.84-.32c-.29-1.68-1.09-3.23-2.3-4.44-1.27-1.28-2.92-2.1-4.7-2.34l-.26,1.85c2.76.38,4.95,2.51,5.42,5.25h0Zm2.88-8.01C18.08,1.77,15.34.4,12.38,0l-.26,1.85c5.1.72,9.16,4.65,10.04,9.73l1.84-.31c-.48-2.8-1.82-5.38-3.83-7.38Z"></path>
+    </symbol>
+    
+    <!-- icon-mail -->
+    <symbol id="icon-mail" viewBox="0 0 22 16">
+      <path d="M-0.000,-0.001 L-0.000,16.001 L22.000,16.001 L22.000,-0.001 L-0.000,-0.001 ZM19.353,1.333 L10.999,7.812 L2.648,1.333 L19.353,1.333 ZM1.375,14.667 L1.375,2.054 L10.999,9.519 L20.624,2.054 L20.624,14.667 L1.375,14.667 Z"></path>
+    </symbol>
+    
+    <!-- icon-new_tab -->
+    <symbol id="icon-new_tab" viewBox="0 0 32 32">
+      <path d="M6 0v26h26v-26h-26zM29.5 23.5h-21v-21h21v21z"></path>
+      <path d="M2.5 29.5v-23.5h-2.5v26h26v-2.5h-2.5z"></path>
+      <path d="M14.551 19.552l7.366-7.366v5.3h2.5v-9.567h-9.567v2.5h5.3l-7.366 7.366z"></path>
+    </symbol>
+    
+    <!-- icon-pdf -->
+    <symbol id="icon-pdf" viewBox="0 0 73 32">
+      <path d="M7.273 0h58.182c4.017 0 7.273 3.256 7.273 7.273v0 17.455c0 4.017-3.256 7.273-7.273 7.273v0h-58.182c-4.017 0-7.273-3.256-7.273-7.273v0-17.455c0-4.017 3.256-7.273 7.273-7.273v0zM19.418 19.276c0.101 0.005 0.219 0.008 0.338 0.008 1.762 0 3.38-0.613 4.654-1.638l-0.014 0.011c1.174-0.998 1.914-2.477 1.914-4.128 0-0.077-0.002-0.153-0.005-0.229l0 0.011c0.006-0.091 0.010-0.197 0.010-0.304 0-1.474-0.672-2.791-1.725-3.662l-0.008-0.006c-1.264-0.863-2.824-1.377-4.505-1.377-0.194 0-0.387 0.007-0.578 0.020l0.026-0.001h-6.481v17.126h3.75v-5.83h2.618zM18.055 10.673c0.184-0.020 0.397-0.031 0.612-0.031 1.052 0 2.041 0.268 2.903 0.741l-0.031-0.016c0.542 0.447 0.885 1.119 0.885 1.871 0 0.054-0.002 0.107-0.005 0.16l0-0.007c0.006 0.072 0.010 0.155 0.010 0.24 0 0.847-0.355 1.611-0.923 2.152l-0.001 0.001c-0.879 0.512-1.935 0.815-3.062 0.815-0.236 0-0.469-0.013-0.698-0.039l0.028 0.003h-1.002v-5.888h1.284zM34.419 25.105c0.168 0.007 0.365 0.012 0.562 0.012 1.787 0 3.494-0.347 5.056-0.976l-0.091 0.032c1.388-0.647 2.507-1.674 3.248-2.949l0.019-0.035c0.769-1.287 1.223-2.838 1.223-4.495 0-0.048-0-0.096-0.001-0.143l0 0.007c0.003-0.093 0.005-0.203 0.005-0.313 0-1.644-0.439-3.186-1.205-4.515l0.023 0.044c-0.76-1.257-1.856-2.242-3.166-2.846l-0.045-0.018c-1.497-0.599-3.232-0.946-5.048-0.946-0.22 0-0.438 0.005-0.655 0.015l0.031-0.001h-5.353v17.127h5.398zM34.612 10.673q5.898 0 5.898 5.852 0 5.887-5.898 5.887h-1.843v-11.738h1.841zM59.385 7.98h-11.978v17.126h3.75v-7.651h7.455v-2.826h-7.478v-3.807h8.25v-2.842z"/>
+    </symbol>
+    
+    <!-- icon-list -->
+    <symbol id="icon-list" viewBox="0 0 16 16">
+      <path d="M5.200,16.000 L5.200,13.334 L16.000,13.334 L16.000,16.000 L5.200,16.000 ZM5.200,6.666 L16.000,6.666 L16.000,9.333 L5.200,9.333 L5.200,6.666 ZM5.200,-0.000 L16.000,-0.000 L16.000,2.667 L5.200,2.667 L5.200,-0.000 ZM-0.001,13.334 L2.699,13.334 L2.699,16.000 L-0.001,16.000 L-0.001,13.334 ZM-0.001,6.666 L2.699,6.666 L2.699,9.333 L-0.001,9.333 L-0.001,6.666 ZM-0.001,-0.000 L2.699,-0.000 L2.699,2.667 L-0.001,2.667 L-0.001,-0.000 Z"></path>
+    </symbol>
+    
+    <!-- icon-star -->
+    <symbol id="icon-star" viewBox="0 0 16 20">
+      <path d="M16 10C13.7178 10.7665 10.148 11.0864 10.148 11.0864L13.6107 16.6438L8.83213 12.3102C8.69796 15.4503 8 19.375 8 19.375C8 19.375 7.30205 15.4503 7.16788 12.3102L2.38929 16.6438L5.85196 11.0864C5.85196 11.0864 2.28092 10.768 0 10C2.28221 9.23346 5.85196 8.91357 5.85196 8.91357L2.38929 3.35616L7.16788 7.68983C7.30205 4.54974 8 0.625 8 0.625C8 0.625 8.69796 4.54974 8.83213 7.68983L13.6107 3.35616L10.148 8.91357C10.148 8.91357 13.7191 9.23195 16 10Z"></path>
+    </symbol>
+    
+    <!-- icon-shine -->
+    <symbol id="icon-shine" viewBox="0 0 17 25">
+      <g clip-path="url(#clip0_11719_1149)">
+        <path d="M16.8118 12.6458C16.8118 12.6458 13.8311 13.0333 11.8997 14.309C11.244 14.7382 10.3796 15.7039 10.004 17.0393C9.03233 20.4908 8.81177 24.5087 8.81177 24.5087C8.81177 24.5087 8.5912 20.4849 7.61952 17.0393C7.24396 15.7039 6.37958 14.7442 5.72384 14.309C3.78643 13.0333 0.811768 12.6458 0.811768 12.6458C0.811768 12.6458 3.79239 12.2583 5.72384 10.9826C6.37958 10.5534 7.24396 9.5877 7.61952 8.25238C8.58524 4.80678 8.81177 0.782936 8.81177 0.782936C8.81177 0.782936 9.03233 4.80678 10.004 8.25238C10.3796 9.5877 11.244 10.5475 11.8997 10.9826C13.8371 12.2583 16.8118 12.6458 16.8118 12.6458Z"></path>
+      </g>
+      <defs>
+        <clipPath id="clip0_11719_1149">
+          <rect width="17" height="25" fill="white"></rect>
+        </clipPath>
+      </defs>
+    </symbol>
+    
+    <!-- icon-arrow -->
+    <symbol id="icon-arrow" viewBox="0 0 16 12">
+      <path d="M15.4951 5.99984C15.4951 6.2035 15.3334 6.36789 15.1332 6.36789C13.2271 6.36789 11.8109 6.89053 10.9254 7.92108C9.62982 9.4301 9.89763 11.5599 9.90004 11.582C9.92658 11.7832 9.78906 11.9697 9.59122 11.9967C9.39338 12.0237 9.21001 11.8838 9.18347 11.6826C9.169 11.582 8.86259 9.20681 10.3753 7.44261C11.4031 6.2403 13.0052 5.63178 15.1332 5.63178C15.3334 5.63178 15.4951 5.79618 15.4951 5.99984Z"></path>
+      <path d="M15.4951 6.00011C15.4951 6.20377 15.3334 6.36816 15.1332 6.36816L1.12509 6.36816C0.924834 6.36816 0.763184 6.20377 0.763184 6.00011C0.763184 5.79645 0.924834 5.63206 1.12509 5.63206L11.7216 5.63206C11.1981 5.35233 10.7493 4.99409 10.3753 4.55734C8.865 2.79068 9.17141 0.417955 9.18347 0.317354C9.21001 0.116151 9.39338 -0.0237097 9.59122 0.00328121C9.78906 0.0302716 9.92658 0.216753 9.90004 0.417956C9.89522 0.449854 9.63223 2.57475 10.9254 4.07887C11.8109 5.10942 13.2247 5.63206 15.1332 5.63206C15.3334 5.63206 15.4951 5.79645 15.4951 6.00011Z"></path>
+    </symbol>
+    
+    <!-- icon-pin -->
+    <symbol id="icon-pin" viewBox="0 0 9 12">
+      <path d="M4.97754 0.110352C7.18674 0.110352 8.97754 1.9015 8.97754 4.11106C8.97754 6.32028 5.4193 11.8889 4.97754 11.8889C4.53541 11.8889 0.977539 6.32026 0.977539 4.11106C0.977539 1.9015 2.76834 0.110352 4.97754 0.110352ZM4.97754 5.6409C5.82226 5.6409 6.50737 4.95579 6.50737 4.11106C6.50737 3.26563 5.82226 2.58052 4.97754 2.58052C4.13282 2.58052 3.44734 3.26563 3.44734 4.11106C3.44734 4.95579 4.13282 5.6409 4.97754 5.6409Z"></path>
+    </symbol>
+    
+    <!-- icon-phone -->
+    <symbol id="icon-phone" viewBox="0 0 17 25">
+      <g clip-path="url(#clip0_12019_2656)">
+        <path d="M1.61897 24.2996H15.4787C16.0686 24.2996 16.5488 23.8193 16.5488 23.2294V1.77034C16.5488 1.18042 16.0686 0.700195 15.4787 0.700195H1.61897C1.02906 0.700195 0.548828 1.18042 0.548828 1.77034V23.2281C0.548828 23.818 1.02906 24.2982 1.61897 24.2982V24.2996ZM1.35144 1.77034C1.35144 1.62453 1.4745 1.5028 1.61897 1.5028H15.4787C15.6245 1.5028 15.7462 1.62587 15.7462 1.77034V19.4652H1.35144V1.77034ZM1.35144 20.2691H15.7462V23.2294C15.7462 23.3752 15.6232 23.497 15.4787 23.497H1.61897C1.47317 23.497 1.35144 23.3739 1.35144 23.2294V20.2691Z" fill="#484774"></path>
+        <path d="M8.66722 22.8223C9.24509 22.8223 9.71462 22.3528 9.71462 21.7749C9.71462 21.1971 9.24509 20.7275 8.66722 20.7275C8.08934 20.7275 7.61981 21.1971 7.61981 21.7749C7.61981 22.3528 8.08934 22.8223 8.66722 22.8223Z" fill="#484774"></path>
+        <path d="M9.58084 2.36035H7.81643C7.59438 2.36035 7.41513 2.5396 7.41513 2.76166C7.41513 2.98371 7.59438 3.16296 7.81643 3.16296H9.58084C9.80289 3.16296 9.98214 2.98371 9.98214 2.76166C9.98214 2.5396 9.80289 2.36035 9.58084 2.36035Z" fill="#484774"></path>
+      </g>
+      <defs>
+        <clipPath id="clip0_12019_2656">
+          <rect width="17" height="25" fill="white" transform="translate(0.548828 0.700195)"></rect>
+        </clipPath>
+      </defs>
+    </symbol>
+  </svg>
+
+  <!-- Script links -->
+  <script src="scripts.js"></script>
+</body>
+</html>
